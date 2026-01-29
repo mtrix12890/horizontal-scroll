@@ -1,0 +1,45 @@
+@font-face {
+    font-family: "en";
+    src: url("../fonts/en/Bold.woff2");
+    src: url("../fonts/en/Bold.ttf");
+    src: url("../fonts/en/Bold.otf");
+}
+
+@font-face {
+    font-family: "fa";
+    src: url("../fonts/fa/Lalezar.woff");
+    src: url("../fonts/fa/Lalezar.ttf");
+    src: url("../fonts/fa/Lalezar.otf");
+}
+
+@font-face {
+    font-family: "fa-k";
+    src: url("../fonts/fa/koodak.ttf");
+}
+
+html {
+    font-size: 100%;
+}
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    border-spacing: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: bold;
+    border: none;
+    outline: none;
+}
+
+:not(i) {
+    font-family: en;
+}
+
+body {
+    background-color: #111;
+
+}

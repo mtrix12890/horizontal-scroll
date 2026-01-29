@@ -1,0 +1,43 @@
+.list {
+    display: flex;
+    overflow-x: auto;
+    margin: 2rem;
+    padding: .5rem;
+    border-radius: .5rem;
+    background-color: #ffffff1a;
+    scroll-snap-type: x mandatory;
+    counter-reset: mtrix;
+}
+
+.item {
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    margin: .5rem;
+    border-radius: .5rem;
+    background-color: #ffffff1a;
+}
+
+.itemimg {
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: .3rem;
+    scroll-snap-align: start;
+}
+
+.itemtitle {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-top: 1rem;
+    text-align: center;
+
+}
+
+.itemtitle::after {
+    counter-increment: mtrix;
+    content: counter(mtrix);    
+    font-family: en;
+    font-size: 1.5rem;
+
+}
